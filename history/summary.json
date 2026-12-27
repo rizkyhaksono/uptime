@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 701,
-    "timeDay": 694,
-    "timeWeek": 695,
-    "timeMonth": 720,
-    "timeYear": 701,
+    "time": 700,
+    "timeDay": 625,
+    "timeWeek": 704,
+    "timeMonth": 717,
+    "timeYear": 700,
     "dailyMinutesDown": {}
   },
   {
@@ -23,16 +23,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/status.natee.my.id.ico",
     "slug": "uptime-monitor-v2",
     "status": "down",
-    "uptime": "98.58%",
-    "uptimeDay": "99.92%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "98.16%",
-    "time": 916,
-    "timeDay": 892,
-    "timeWeek": 1375,
-    "timeMonth": 1702,
-    "timeYear": 970,
+    "uptime": "98.51%",
+    "uptimeDay": "66.09%",
+    "uptimeWeek": "95.16%",
+    "uptimeMonth": "98.89%",
+    "uptimeYear": "98.07%",
+    "time": 915,
+    "timeDay": 293,
+    "timeWeek": 1213,
+    "timeMonth": 1657,
+    "timeYear": 961,
     "dailyMinutesDown": {
       "2026-01-06": 17,
       "2026-01-13": 82,
@@ -65,7 +65,8 @@
       "2026-04-23": 21,
       "2026-05-01": 38,
       "2026-05-12": 122,
-      "2026-12-26": 1
+      "2026-12-27": 177,
+      "2026-12-26": 312
     }
   },
   {
@@ -74,16 +75,16 @@
     "icon": "https://natee.my.id/favicon.ico",
     "slug": "portfolio-my-id",
     "status": "down",
-    "uptime": "55.38%",
-    "uptimeDay": "99.94%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "58.56%",
+    "uptime": "55.22%",
+    "uptimeDay": "66.10%",
+    "uptimeWeek": "95.16%",
+    "uptimeMonth": "98.89%",
+    "uptimeYear": "58.40%",
     "time": 6987,
-    "timeDay": 1785,
-    "timeWeek": 1961,
+    "timeDay": 0,
+    "timeWeek": 1989,
     "timeMonth": 1978,
-    "timeYear": 6405,
+    "timeYear": 6409,
     "dailyMinutesDown": {
       "2026-01-05": 392,
       "2026-01-09": 391,
@@ -169,7 +170,8 @@
       "2026-10-09": 1440,
       "2026-10-08": 1440,
       "2026-10-07": 612,
-      "2026-12-26": 1
+      "2026-12-27": 177,
+      "2026-12-26": 311
     }
   },
   {
@@ -178,15 +180,15 @@
     "icon": "https://natee.my.id/favicon.ico",
     "slug": "portfolio-api-v3",
     "status": "down",
-    "uptime": "96.59%",
-    "uptimeDay": "99.95%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "94.82%",
-    "time": 2120,
-    "timeDay": 768,
-    "timeWeek": 1004,
-    "timeMonth": 1227,
+    "uptime": "96.54%",
+    "uptimeDay": "66.12%",
+    "uptimeWeek": "95.16%",
+    "uptimeMonth": "98.89%",
+    "uptimeYear": "94.73%",
+    "time": 2119,
+    "timeDay": 296,
+    "timeWeek": 903,
+    "timeMonth": 1197,
     "timeYear": 2122,
     "dailyMinutesDown": {
       "2026-01-05": 388,
@@ -221,7 +223,8 @@
       "2026-10-23": 576,
       "2026-10-29": 135,
       "2026-10-28": 929,
-      "2026-12-26": 1
+      "2026-12-27": 177,
+      "2026-12-26": 311
     }
   },
   {
@@ -230,14 +233,14 @@
     "icon": "https://api.otakudesu.natee.my.id/favicon.ico",
     "slug": "otakudesu-api",
     "status": "down",
-    "uptime": "82.06%",
-    "uptimeDay": "99.96%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "67.29%",
+    "uptime": "82.02%",
+    "uptimeDay": "66.13%",
+    "uptimeWeek": "95.16%",
+    "uptimeMonth": "98.89%",
+    "uptimeYear": "67.20%",
     "time": 803,
-    "timeDay": 808,
-    "timeWeek": 855,
+    "timeDay": 0,
+    "timeWeek": 844,
     "timeMonth": 821,
     "timeYear": 770,
     "dailyMinutesDown": {
@@ -373,7 +376,8 @@
       "2026-11-09": 1440,
       "2026-11-08": 1440,
       "2026-11-07": 529,
-      "2026-12-26": 1
+      "2026-12-27": 177,
+      "2026-12-26": 311
     }
   },
   {
@@ -382,15 +386,15 @@
     "icon": "https://otakudesu.natee.my.id/favicon.ico",
     "slug": "otakudesu-frontend",
     "status": "down",
-    "uptime": "97.26%",
-    "uptimeDay": "99.97%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "92.58%",
-    "time": 2828,
-    "timeDay": 908,
-    "timeWeek": 1137,
-    "timeMonth": 1172,
+    "uptime": "97.23%",
+    "uptimeDay": "66.14%",
+    "uptimeWeek": "95.16%",
+    "uptimeMonth": "98.89%",
+    "uptimeYear": "92.48%",
+    "time": 2827,
+    "timeDay": 298,
+    "timeWeek": 1004,
+    "timeMonth": 1145,
     "timeYear": 3212,
     "dailyMinutesDown": {
       "2026-01-05": 383,
@@ -456,7 +460,8 @@
       "2026-09-12": 527,
       "2026-09-11": 1440,
       "2026-09-10": 857,
-      "2026-12-26": 0
+      "2026-12-27": 177,
+      "2026-12-26": 311
     }
   },
   {
@@ -471,9 +476,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 285,
-    "timeDay": 396,
-    "timeWeek": 338,
-    "timeMonth": 350,
+    "timeDay": 198,
+    "timeWeek": 346,
+    "timeMonth": 345,
     "timeYear": 301,
     "dailyMinutesDown": {}
   },
@@ -489,10 +494,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 2508,
-    "timeDay": 2360,
-    "timeWeek": 2340,
-    "timeMonth": 2372,
-    "timeYear": 2507,
+    "timeDay": 2297,
+    "timeWeek": 2370,
+    "timeMonth": 2369,
+    "timeYear": 2505,
     "dailyMinutesDown": {
       "2026-04-23": 62
     }

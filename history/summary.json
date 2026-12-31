@@ -13,7 +13,7 @@
     "time": 699,
     "timeDay": 784,
     "timeWeek": 667,
-    "timeMonth": 707,
+    "timeMonth": 712,
     "timeYear": 699,
     "dailyMinutesDown": {}
   },
@@ -31,7 +31,7 @@
     "time": 922,
     "timeDay": 1221,
     "timeWeek": 1177,
-    "timeMonth": 1620,
+    "timeMonth": 1630,
     "timeYear": 969,
     "dailyMinutesDown": {
       "2026-01-06": 17,
@@ -75,15 +75,15 @@
     "icon": "https://natee.my.id/favicon.ico",
     "slug": "portfolio-my-id",
     "status": "up",
-    "uptime": "56.28%",
+    "uptime": "56.35%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "87.95%",
     "uptimeMonth": "97.23%",
-    "uptimeYear": "59.34%",
+    "uptimeYear": "59.41%",
     "time": 6962,
     "timeDay": 1739,
     "timeWeek": 2044,
-    "timeMonth": 1944,
+    "timeMonth": 1939,
     "timeYear": 6350,
     "dailyMinutesDown": {
       "2026-01-05": 392,
@@ -232,16 +232,16 @@
     "url": "https://api.otakudesu.natee.my.id/docs",
     "icon": "https://api.otakudesu.natee.my.id/favicon.ico",
     "slug": "otakudesu-api",
-    "status": "up",
-    "uptime": "82.05%",
-    "uptimeDay": "100.00%",
+    "status": "down",
+    "uptime": "82.06%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "87.95%",
     "uptimeMonth": "97.23%",
     "uptimeYear": "67.06%",
     "time": 804,
-    "timeDay": 821,
-    "timeWeek": 922,
-    "timeMonth": 833,
+    "timeDay": 809,
+    "timeWeek": 906,
+    "timeMonth": 831,
     "timeYear": 772,
     "dailyMinutesDown": {
       "2026-01-05": 384,
@@ -377,7 +377,8 @@
       "2026-11-08": 1440,
       "2026-11-07": 529,
       "2026-12-27": 904,
-      "2026-12-26": 311
+      "2026-12-26": 311,
+      "2026-12-31": 0
     }
   },
   {
@@ -394,7 +395,7 @@
     "time": 3029,
     "timeDay": 778,
     "timeWeek": 1240,
-    "timeMonth": 1194,
+    "timeMonth": 1203,
     "timeYear": 3229,
     "dailyMinutesDown": {
       "2026-01-05": 383,
@@ -478,7 +479,7 @@
     "time": 286,
     "timeDay": 739,
     "timeWeek": 310,
-    "timeMonth": 348,
+    "timeMonth": 351,
     "timeYear": 304,
     "dailyMinutesDown": {}
   },
@@ -496,7 +497,7 @@
     "time": 2506,
     "timeDay": 2412,
     "timeWeek": 2263,
-    "timeMonth": 2366,
+    "timeMonth": 2369,
     "timeYear": 2511,
     "dailyMinutesDown": {
       "2026-04-23": 62
